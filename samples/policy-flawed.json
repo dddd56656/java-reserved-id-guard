@@ -1,0 +1,21 @@
+{
+  "name": "flawed-legacy-iam-policy",
+  "mode": "denylist",
+  "allowedPattern": "",
+  "minLength": 1,
+  "maxLength": 256,
+  "normalization": "NONE",
+  "caseFolding": false,
+  "localeSensitive": true,
+  "locale": "tr",
+  "caseTransformHint": "input.toLowerCase()",
+  "blockConfusables": false,
+  "blockMixedScripts": false,
+  "blockInvisibleAndBidi": false,
+  "blockPercentEncoding": false,
+  "reservedIdentities": [
+    "Admin",
+    "\u0430dmin",
+    "guest"
+  ]
+}
